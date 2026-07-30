@@ -20,9 +20,9 @@ CHECKLIST FOR THIS PAGE:
 
 <div class="hero">
   <img src="assets/images/profile.png" alt="[YOUR NAME]" class="profile-photo">
-  <h1>[YOUR NAME]</h1>
-  <p><strong>[YOUR JOB TITLE]</strong></p>
-  <p><em>[YOUR TAGLINE — e.g., Turning spatial data into insights | GIS | Remote Sensing | Python]</em></p>
+  <h1>Muhammad Faizal Rafli</h1>
+  <p><strong>Geospatial Specialist</strong></p>
+  <p><em>[Turning spatial data into insights | Spatial Data Analyst | Environmental and Geoscience Enthusiast | Advanced GIS Modeling & Remote Sensing]</em></p>
 </div>
 
 ---
@@ -32,15 +32,7 @@ CHECKLIST FOR THIS PAGE:
 <div class="about-section" markdown>
 <div class="about-text" markdown>
 
-[Replace this paragraph with your own bio. Write 3–4 sentences covering: your background and
-what you specialize in, the kinds of problems you work on, the tools and methods you use,
-and what you are currently looking for. Example below:]
-
-I am a geospatial data scientist with a background in remote sensing and machine learning.
-I work on extracting actionable insights from satellite imagery and large spatial datasets
-using Python, Google Earth Engine, and open-source GIS tools. I am passionate about applying
-GeoAI techniques to real-world challenges in land use mapping, climate monitoring, and urban
-planning. I am currently seeking opportunities in [YOUR TARGET ROLE] in [YOUR TARGET LOCATION].
+Geospatial Data Specialist & Remote Sensing Specialist with a strong background in remote sensing, spatial databases, environmental, and geosciences. Experienced in GEE, QGIS, Python, and PostGIS with hands-on projects involving WebGIS development, volcanic hazard mapping, and geospatial automation. Graduated a Master’s degree in Geodesy and Geomatics Engineering at Institut Teknologi Bandung, Indonesia. Interested in leveraging Geospatial Data Engineering and Location Intelligence to drive sustainable energy solutions and optimize spatial risk management.  I am currently seeking opportunities in geospatial analyst. I am willing to relocate for the opportunities.
 
 </div>
 
@@ -53,7 +45,7 @@ planning. I am currently seeking opportunities in [YOUR TARGET ROLE] in [YOUR TA
 ---
 
 [View My Projects :material-arrow-right:](projects/index.md){ .md-button .md-button--primary }
-[Download CV :material-download:](assets/[YOUR-NAME]-CV.pdf){ .md-button }
+[Download CV :material-download:](assets/Muhammad Faizal Rafli-CV.pdf){ .md-button }
 
 
 ---
