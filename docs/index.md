@@ -19,10 +19,10 @@ CHECKLIST FOR THIS PAGE:
 
 
 <div class="hero">
-  <img src="assets/images/profile.png" alt="[YOUR NAME]" class="profile-photo">
+  <img src="assets/images/profile.png" alt="Muhammad Faizal Rafli" class="profile-photo">
   <h1>Muhammad Faizal Rafli</h1>
   <p><strong>Geospatial Specialist</strong></p>
-  <p><em>[Turning spatial data into insights | Spatial Data Analyst | Environmental and Geoscience Enthusiast | Advanced GIS Modeling & Remote Sensing]</em></p>
+  <p><em>[Turning spatial data into insights | Spatial Data Analyst | Environmental and Geoscience Enthusiast | GIS Data Engineering & Remote Sensing]</em></p>
 </div>
 
 ---
@@ -110,5 +110,5 @@ Geospatial Data Specialist & Remote Sensing Specialist with a strong background 
 
 ## Connect
 
-[GitHub](https://github.com/[YOUR-GITHUB-USERNAME]){ .md-button }
-[LinkedIn](https://linkedin.com/in/[YOUR-LINKEDIN-USERNAME]){ .md-button }
+[GitHub](https://faizalgithub01.github.io/faizalgeospatialportfolio.github.io/){ .md-button }
+[LinkedIn](https://www.linkedin.com/in/muhammadfaizalrafli/){ .md-button }
